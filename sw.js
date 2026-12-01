@@ -1,4 +1,4 @@
-const CACHE_NAME = 'standard-martina-v-1.0.3';
+const CACHE_NAME = 'standard-martina-v-1.0.0';
 const ASSETS = [
   './',
   './index.html',
